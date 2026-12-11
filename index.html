@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOMA Comedores</title>
+<script>
+  // La app se mudó a joma-comedores.github.io; se conserva la ruta, la clave (?c=) y lo demás.
+  location.replace('https://joma-comedores.github.io' + location.pathname + location.search + location.hash);
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#2b0f17;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#f3c9d3}</style>
+</head>
+<body>
+<p>Abriendo tu gafete…<br><a id="ir" href="https://joma-comedores.github.io/gafete-joma/">Toca aquí si no se abre solo</a></p>
+<script>document.getElementById('ir').href = 'https://joma-comedores.github.io' + location.pathname + location.search + location.hash;</script>
+</body>
+</html>
